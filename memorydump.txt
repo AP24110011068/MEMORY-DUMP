@@ -1,0 +1,465 @@
+PID     PPID    ImageFileName   Offset(V)       Threads Handles SessionId       Wow64   CreateTime      ExitTime       File output
+
+4       0       System  0xd4030b4e1040  484     -       N/A     False   2026-06-23 06:04:14.000000 UTC  N/A     Disabled
+308     4       Secure System   0xd4030b7f5040  0       -       N/A     False   2026-06-23 06:04:11.000000 UTC  N/A    Disabled
+352     4       Registry        0xd4030b9c5080  4       -       N/A     False   2026-06-23 06:04:11.000000 UTC  N/A    Disabled
+1116    4       smss.exe        0xd40315ba8040  2       -       N/A     False   2026-06-23 06:04:14.000000 UTC  N/A    Disabled
+1556    1320    csrss.exe       0xd4031e772140  19      -       0       False   2026-06-23 06:04:22.000000 UTC  N/A    Disabled
+1684    1320    wininit.exe     0xd40322054140  2       -       0       False   2026-06-23 06:04:25.000000 UTC  N/A    Disabled
+1692    1676    csrss.exe       0xd4032201d180  17      -       1       False   2026-06-23 06:04:25.000000 UTC  N/A    Disabled
+1760    1684    services.exe    0xd40322574080  8       -       0       False   2026-06-23 06:04:25.000000 UTC  N/A    Disabled
+1784    1684    LsaIso.exe      0xd40322144080  1       -       0       False   2026-06-23 06:04:25.000000 UTC  N/A    Disabled
+1792    1684    lsass.exe       0xd403223f4080  13      -       0       False   2026-06-23 06:04:25.000000 UTC  N/A    Disabled
+1908    1760    svchost.exe     0xd40322e77080  18      -       0       False   2026-06-23 06:04:26.000000 UTC  N/A    Disabled
+1916    1684    fontdrvhost.ex  0xd40322e3c080  5       -       0       False   2026-06-23 06:04:26.000000 UTC  N/A    Disabled
+1992    1760    WUDFHost.exe    0xd40322de8080  10      -       0       False   2026-06-23 06:04:26.000000 UTC  N/A    Disabled
+1056    1760    svchost.exe     0xd40322ed6080  12      -       0       False   2026-06-23 06:04:26.000000 UTC  N/A    Disabled
+1300    1760    svchost.exe     0xd40322edf080  6       -       0       False   2026-06-23 06:04:26.000000 UTC  N/A    Disabled
+1544    1760    WUDFHost.exe    0xd40322e48080  5       -       0       False   2026-06-23 06:04:26.000000 UTC  N/A    Disabled
+2040    1760    WUDFHost.exe    0xd40322e720c0  20      -       0       False   2026-06-23 06:04:26.000000 UTC  N/A    Disabled
+2072    1760    WUDFHost.exe    0xd40322e8f080  26      -       0       False   2026-06-23 06:04:26.000000 UTC  N/A    Disabled
+2136    1676    winlogon.exe    0xd40323232100  6       -       1       False   2026-06-23 06:04:26.000000 UTC  N/A    Disabled
+2204    2136    fontdrvhost.ex  0xd4032326d080  5       -       1       False   2026-06-23 06:04:26.000000 UTC  N/A    Disabled
+2216    1760    WUDFHost.exe    0xd4032329c080  10      -       0       False   2026-06-23 06:04:26.000000 UTC  N/A    Disabled
+2304    2136    LogonUI.exe     0xd40322f41080  0       -       1       False   2026-06-23 06:04:26.000000 UTC  2026-06-23 06:04:58.000000 UTC  Disabled
+2316    2136    dwm.exe 0xd403233020c0  20      -       1       False   2026-06-23 06:04:26.000000 UTC  N/A     Disabled
+2376    1760    WUDFHost.exe    0xd40322f44080  5       -       0       False   2026-06-23 06:04:26.000000 UTC  N/A    Disabled
+2504    1760    svchost.exe     0xd40322f43080  3       -       0       False   2026-06-23 06:04:26.000000 UTC  N/A    Disabled
+2496    1760    svchost.exe     0xd403233a0080  0       -       0       False   2026-06-23 06:04:26.000000 UTC  2026-06-23 06:24:26.000000 UTC  Disabled
+2512    1760    svchost.exe     0xd40322f1c080  4       -       0       False   2026-06-23 06:04:26.000000 UTC  N/A    Disabled
+2528    1760    svchost.exe     0xd403233a3080  5       -       0       False   2026-06-23 06:04:26.000000 UTC  N/A    Disabled
+2576    1760    WUDFHost.exe    0xd40322f06080  5       -       0       False   2026-06-23 06:04:26.000000 UTC  N/A    Disabled
+2680    1760    svchost.exe     0xd40322eb6080  5       -       0       False   2026-06-23 06:04:26.000000 UTC  N/A    Disabled
+2688    1760    svchost.exe     0xd403233e5080  13      -       0       False   2026-06-23 06:04:26.000000 UTC  N/A    Disabled
+2704    1760    svchost.exe     0xd40323441080  8       -       0       False   2026-06-23 06:04:26.000000 UTC  N/A    Disabled
+2716    1760    svchost.exe     0xd4032343f080  12      -       0       False   2026-06-23 06:04:26.000000 UTC  N/A    Disabled
+2768    1760    svchost.exe     0xd40323467080  2       -       0       False   2026-06-23 06:04:26.000000 UTC  N/A    Disabled
+2784    1760    svchost.exe     0xd40323437080  0       -       0       False   2026-06-23 06:04:26.000000 UTC  2026-06-23 06:06:26.000000 UTC  Disabled
+2860    1760    svchost.exe     0xd4032347f080  27      -       0       False   2026-06-23 06:04:26.000000 UTC  N/A    Disabled
+3004    1760    svchost.exe     0xd403234f5080  6       -       0       False   2026-06-23 06:04:26.000000 UTC  N/A    Disabled
+3012    1760    svchost.exe     0xd403234f4080  5       -       0       False   2026-06-23 06:04:26.000000 UTC  N/A    Disabled
+3020    1760    svchost.exe     0xd403234f1080  4       -       0       False   2026-06-23 06:04:26.000000 UTC  N/A    Disabled
+3032    1760    svchost.exe     0xd403234ec080  12      -       0       False   2026-06-23 06:04:26.000000 UTC  N/A    Disabled
+2900    1760    svchost.exe     0xd4032344d080  5       -       0       False   2026-06-23 06:04:26.000000 UTC  N/A    Disabled
+3120    1760    svchost.exe     0xd4032341d080  6       -       0       False   2026-06-23 06:04:26.000000 UTC  N/A    Disabled
+3136    1760    svchost.exe     0xd40323419080  9       -       0       False   2026-06-23 06:04:26.000000 UTC  N/A    Disabled
+3156    1760    svchost.exe     0xd40323416080  0       -       0       False   2026-06-23 06:04:26.000000 UTC  2026-06-23 06:04:57.000000 UTC  Disabled
+3172    1760    svchost.exe     0xd403235ee080  14      -       0       False   2026-06-23 06:04:26.000000 UTC  N/A    Disabled
+3236    1760    svchost.exe     0xd403236230c0  3       -       0       False   2026-06-23 06:04:26.000000 UTC  N/A    Disabled
+3280    1760    OffloadItemSer  0xd403235dd080  8       -       0       False   2026-06-23 06:04:26.000000 UTC  N/A    Disabled
+3308    1760    svchost.exe     0xd403236a4080  14      -       0       False   2026-06-23 06:04:26.000000 UTC  N/A    Disabled
+3320    1760    svchost.exe     0xd403236a0080  27      -       0       False   2026-06-23 06:04:26.000000 UTC  N/A    Disabled
+3412    1760    svchost.exe     0xd403235f5080  8       -       0       False   2026-06-23 06:04:26.000000 UTC  N/A    Disabled
+3524    1760    upfc.exe        0xd403236f0080  0       -       0       False   2026-06-23 06:04:26.000000 UTC  2026-06-23 06:04:58.000000 UTC  Disabled
+3548    1760    svchost.exe     0xd4032373f080  0       -       0       False   2026-06-23 06:04:26.000000 UTC  2026-06-23 06:06:29.000000 UTC  Disabled
+3860    3032    dxgiadaptercac  0xd403239ee080  0       -       0       False   2026-06-23 06:04:26.000000 UTC  2026-06-23 06:04:41.000000 UTC  Disabled
+3868    1760    svchost.exe     0xd403239ef080  5       -       0       False   2026-06-23 06:04:26.000000 UTC  N/A    Disabled
+4044    1760    svchost.exe     0xd403239f8080  7       -       0       False   2026-06-23 06:04:27.000000 UTC  N/A    Disabled
+3076    1760    svchost.exe     0xd403238c9080  2       -       0       False   2026-06-23 06:04:27.000000 UTC  N/A    Disabled
+3880    1760    svchost.exe     0xd403239e1080  4       -       0       False   2026-06-23 06:04:27.000000 UTC  N/A    Disabled
+4136    1760    NVDisplay.Cont  0xd40323c1c080  44      -       0       False   2026-06-23 06:04:27.000000 UTC  N/A    Disabled
+4196    1760    svchost.exe     0xd40323ce6080  13      -       0       False   2026-06-23 06:04:27.000000 UTC  N/A    Disabled
+4248    1760    svchost.exe     0xd40323c30080  5       -       0       False   2026-06-23 06:04:27.000000 UTC  N/A    Disabled
+4256    1760    svchost.exe     0xd40323c2f080  4       -       0       False   2026-06-23 06:04:27.000000 UTC  N/A    Disabled
+4264    1760    svchost.exe     0xd40323d80080  6       -       0       False   2026-06-23 06:04:27.000000 UTC  N/A    Disabled
+4444    4       MemCompression  0xd40323dd1040  82      -       N/A     False   2026-06-23 06:04:27.000000 UTC  N/A    Disabled
+4504    1760    svchost.exe     0xd40323e56080  3       -       0       False   2026-06-23 06:04:27.000000 UTC  N/A    Disabled
+4552    1760    svchost.exe     0xd40323d9d080  8       -       0       False   2026-06-23 06:04:27.000000 UTC  N/A    Disabled
+4560    1760    svchost.exe     0xd40323d9c080  5       -       0       False   2026-06-23 06:04:27.000000 UTC  N/A    Disabled
+4608    1760    svchost.exe     0xd40323c66080  8       -       0       False   2026-06-23 06:04:27.000000 UTC  N/A    Disabled
+4712    1760    svchost.exe     0xd40323ce4080  10      -       0       False   2026-06-23 06:04:27.000000 UTC  N/A    Disabled
+4736    1760    svchost.exe     0xd40323d0a080  2       -       0       False   2026-06-23 06:04:27.000000 UTC  N/A    Disabled
+5000    4712    audiodg.exe     0xd40323fe7080  0       -       0       False   2026-06-23 06:04:27.000000 UTC  2026-06-23 06:15:25.000000 UTC  Disabled
+5036    4136    dbInstaller.ex  0xd403240d1080  0       -       0       False   2026-06-23 06:04:27.000000 UTC  2026-06-23 06:04:27.000000 UTC  Disabled
+4604    1760    svchost.exe     0xd4032423d080  5       -       0       False   2026-06-23 06:04:27.000000 UTC  N/A    Disabled
+4872    1760    svchost.exe     0xd40324236080  17      -       0       False   2026-06-23 06:04:27.000000 UTC  N/A    Disabled
+4880    4136    NVDisplay.Cont  0xd40324233080  35      -       1       False   2026-06-23 06:04:27.000000 UTC  N/A    Disabled
+4892    1760    svchost.exe     0xd40324230080  25      -       0       False   2026-06-23 06:04:27.000000 UTC  N/A    Disabled
+4328    1760    svchost.exe     0xd40324290080  6       -       0       False   2026-06-23 06:04:27.000000 UTC  N/A    Disabled
+5252    1760    svchost.exe     0xd40324283080  3       -       0       False   2026-06-23 06:04:27.000000 UTC  N/A    Disabled
+5488    1760    svchost.exe     0xd403243840c0  18      -       0       False   2026-06-23 06:04:27.000000 UTC  N/A    Disabled
+5600    1908    WmiPrvSE.exe    0xd40324392080  6       -       0       False   2026-06-23 06:04:27.000000 UTC  N/A    Disabled
+5684    1760    spoolsv.exe     0xd403243cc080  9       -       0       False   2026-06-23 06:04:27.000000 UTC  N/A    Disabled
+5788    3860    DismHost.exe    0xd403244b50c0  0       -       0       False   2026-06-23 06:04:27.000000 UTC  2026-06-23 06:04:36.000000 UTC  Disabled
+5812    1760    svchost.exe     0xd403244750c0  0       -       0       False   2026-06-23 06:04:27.000000 UTC  2026-06-23 06:08:04.000000 UTC  Disabled
+5912    1760    svchost.exe     0xd40324519080  1       -       0       False   2026-06-23 06:04:27.000000 UTC  N/A    Disabled
+5972    1908    WmiPrvSE.exe    0xd403246130c0  0       -       0       False   2026-06-23 06:04:27.000000 UTC  2026-06-23 09:28:39.000000 UTC  Disabled
+6024    1760    svchost.exe     0xd40324608080  5       -       0       False   2026-06-23 06:04:27.000000 UTC  N/A    Disabled
+6092    1760    svchost.exe     0xd403245a90c0  7       -       0       False   2026-06-23 06:04:27.000000 UTC  N/A    Disabled
+6100    1760    TrustedInstall  0xd403245dd080  0       -       0       False   2026-06-23 06:04:27.000000 UTC  2026-06-23 06:07:29.000000 UTC  Disabled
+6112    6024    NgcIso.exe      0xd403245de080  3       -       0       False   2026-06-23 06:04:27.000000 UTC  N/A    Disabled
+5148    1760    svchost.exe     0xd403245c3080  0       -       0       False   2026-06-23 06:04:27.000000 UTC  2026-06-23 06:07:31.000000 UTC  Disabled
+5748    1760    armsvc.exe      0xd40324667080  2       -       0       True    2026-06-23 06:04:27.000000 UTC  N/A    Disabled
+5756    1760    remoting_host.  0xd4032466d080  0       -       0       True    2026-06-23 06:04:27.000000 UTC  2026-06-23 06:12:10.000000 UTC  Disabled
+5656    1760    mDNSResponder.  0xd403245f9080  5       -       0       False   2026-06-23 06:04:27.000000 UTC  N/A    Disabled
+6148    1760    svchost.exe     0xd403247de080  12      -       0       False   2026-06-23 06:04:27.000000 UTC  N/A    Disabled
+6160    1760    svchost.exe     0xd403247db080  2       -       0       False   2026-06-23 06:04:27.000000 UTC  N/A    Disabled
+6168    1760    AppleMobileDev  0xd40324781080  8       -       0       False   2026-06-23 06:04:27.000000 UTC  N/A    Disabled
+6180    1760    ElevocControlS  0xd4032477d080  11      -       0       False   2026-06-23 06:04:27.000000 UTC  N/A    Disabled
+6188    1760    DAX3API.exe     0xd4032477c080  14      -       0       False   2026-06-23 06:04:27.000000 UTC  N/A    Disabled
+6208    1760    GameInputRedis  0xd403247b2080  10      -       0       False   2026-06-23 06:04:27.000000 UTC  N/A    Disabled
+6244    1760    IntelAudioServ  0xd403247aa080  9       -       0       False   2026-06-23 06:04:27.000000 UTC  N/A    Disabled
+6264    1760    LenovoUtilityS  0xd40324844080  6       -       0       False   2026-06-23 06:04:27.000000 UTC  N/A    Disabled
+6272    1760    IntelDisplayUM  0xd403248430c0  0       -       0       False   2026-06-23 06:04:27.000000 UTC  2026-06-23 06:04:37.000000 UTC  Disabled
+6280    1760    LNVDispatcherS  0xd403247d7080  18      -       0       False   2026-06-23 06:04:27.000000 UTC  N/A    Disabled
+6292    1760    ipfsvc.exe      0xd403247d1080  8       -       0       False   2026-06-23 06:04:27.000000 UTC  N/A    Disabled
+6300    1760    CmWebAdmin.exe  0xd403247da0c0  16      -       0       False   2026-06-23 06:04:27.000000 UTC  N/A    Disabled
+6308    1760    ipf_uf.exe      0xd403247d2080  10      -       0       False   2026-06-23 06:04:27.000000 UTC  N/A    Disabled
+6320    1760    nisvcloc.exe    0xd40324852080  2       -       0       True    2026-06-23 06:04:27.000000 UTC  N/A    Disabled
+6328    1760    LenovoVantageS  0xd403247cf080  22      -       0       True    2026-06-23 06:04:27.000000 UTC  N/A    Disabled
+6336    1760    Lenovo.Modern.  0xd4032484f080  30      -       0       True    2026-06-23 06:04:27.000000 UTC  N/A    Disabled
+6344    1760    svchost.exe     0xd4032484e080  8       -       0       False   2026-06-23 06:04:27.000000 UTC  N/A    Disabled
+6352    1760    servicehost.ex  0xd4032484d080  93      -       0       False   2026-06-23 06:04:27.000000 UTC  N/A    Disabled
+6200    1760    svchost.exe     0xd403247b70c0  16      -       0       False   2026-06-23 06:04:27.000000 UTC  N/A    Disabled
+6372    1760    MpDefenderCore  0xd403247cc080  12      -       0       False   2026-06-23 06:04:27.000000 UTC  N/A    Disabled
+6380    1760    OfficeClickToR  0xd403247cd080  21      -       0       False   2026-06-23 06:04:27.000000 UTC  N/A    Disabled
+6396    1760    nimxs.exe       0xd40324710080  13      -       0       True    2026-06-23 06:04:27.000000 UTC  N/A    Disabled
+6404    1760    IntelAnalytics  0xd403247f9080  5       -       0       False   2026-06-23 06:04:27.000000 UTC  N/A    Disabled
+6424    1760    nipxicms.exe    0xd4032470b080  2       -       0       True    2026-06-23 06:04:27.000000 UTC  N/A    Disabled
+6496    1760    mongod.exe      0xd403247020c0  53      -       0       False   2026-06-23 06:04:27.000000 UTC  N/A    Disabled
+6572    1760    CodeMeter.exe   0xd403248d9080  14      -       0       False   2026-06-23 06:04:27.000000 UTC  N/A    Disabled
+6596    1760    nisds.exe       0xd40324877080  29      -       0       False   2026-06-23 06:04:27.000000 UTC  N/A    Disabled
+6608    1760    NvBroadcast.Co  0xd40324743080  6       -       0       False   2026-06-23 06:04:27.000000 UTC  N/A    Disabled
+6616    1760    SmartSense.exe  0xd40324742080  4       -       0       False   2026-06-23 06:04:27.000000 UTC  N/A    Disabled
+6636    1760    RtkAudUService  0xd4032473d080  18      -       0       False   2026-06-23 06:04:27.000000 UTC  N/A    Disabled
+6656    1760    nvcontainer.ex  0xd403248a90c0  36      -       0       False   2026-06-23 06:04:27.000000 UTC  N/A    Disabled
+6696    1760    mysqld.exe      0xd4032488d080  3       -       0       False   2026-06-23 06:04:27.000000 UTC  N/A    Disabled
+6756    1760    niauth_daemon.  0xd403248c6080  8       -       0       True    2026-06-23 06:04:27.000000 UTC  N/A    Disabled
+7244    1760    niroco.exe      0xd40324c16080  33      -       0       False   2026-06-23 06:04:27.000000 UTC  N/A    Disabled
+7264    1760    lkads.exe       0xd40324c0d080  11      -       0       True    2026-06-23 06:04:27.000000 UTC  N/A    Disabled
+7376    1760    IntelConnectiv  0xd40324be8080  22      -       0       False   2026-06-23 06:04:27.000000 UTC  N/A    Disabled
+7720    1760    nidevldu.exe    0xd40326156080  12      -       0       True    2026-06-23 06:04:27.000000 UTC  N/A    Disabled
+7792    1760    nimdnsResponde  0xd40326170080  5       -       0       True    2026-06-23 06:04:27.000000 UTC  N/A    Disabled
+7880    6696    mysqld.exe      0xd403261c1080  39      -       0       False   2026-06-23 06:04:27.000000 UTC  N/A    Disabled
+7896    1760    nipxism.exe     0xd4032620b080  13      -       0       True    2026-06-23 06:04:27.000000 UTC  N/A    Disabled
+8080    1760    lktsrv.exe      0xd40326291080  16      -       0       True    2026-06-23 06:04:27.000000 UTC  N/A    Disabled
+8088    1760    nidmsrv.exe     0xd40326290080  14      -       0       True    2026-06-23 06:04:27.000000 UTC  N/A    Disabled
+8208    1760    svchost.exe     0xd4032642c080  8       -       0       False   2026-06-23 06:04:27.000000 UTC  N/A    Disabled
+8276    7880    conhost.exe     0xd40326420080  4       -       0       False   2026-06-23 06:04:28.000000 UTC  N/A    Disabled
+8392    6252    updater.exe     0xd40324984080  0       -       0       False   2026-06-23 06:04:28.000000 UTC  2026-06-23 06:04:34.000000 UTC  Disabled
+8420    1760    niDiscSvc.exe   0xd40326495080  12      -       0       True    2026-06-23 06:04:28.000000 UTC  N/A    Disabled
+8592    8392    updater.exe     0xd40326430080  0       -       0       False   2026-06-23 06:04:28.000000 UTC  2026-06-23 06:04:34.000000 UTC  Disabled
+8836    6608    NvBroadcast.Co  0xd40324b60080  12      -       1       False   2026-06-23 06:04:28.000000 UTC  N/A    Disabled
+9036    1908    TiWorker.exe    0xd403265a8080  0       -       0       False   2026-06-23 06:04:28.000000 UTC  2026-06-23 06:07:29.000000 UTC  Disabled
+8380    5756    remoting_host.  0xd40326689080  0       -       0       True    2026-06-23 06:04:28.000000 UTC  2026-06-23 06:12:10.000000 UTC  Disabled
+7296    1760    updater.exe     0xd403266ef080  0       -       0       False   2026-06-23 06:04:28.000000 UTC  2026-06-23 06:04:48.000000 UTC  Disabled
+9220    7296    updater.exe     0xd40326850080  0       -       0       False   2026-06-23 06:04:28.000000 UTC  2026-06-23 06:04:48.000000 UTC  Disabled
+9284    1908    unsecapp.exe    0xd40326542080  3       -       0       False   2026-06-23 06:04:28.000000 UTC  N/A    Disabled
+9812    1760    updater.exe     0xd40326a5f080  0       -       0       False   2026-06-23 06:04:28.000000 UTC  2026-06-23 06:04:48.000000 UTC  Disabled
+9848    9812    updater.exe     0xd40326a56080  0       -       0       False   2026-06-23 06:04:28.000000 UTC  2026-06-23 06:04:48.000000 UTC  Disabled
+6236    6656    rundll32.exe    0xd40326d5a080  2       -       1       False   2026-06-23 06:04:28.000000 UTC  N/A    Disabled
+10376   1760    svchost.exe     0xd4032745f080  4       -       0       False   2026-06-23 06:04:28.000000 UTC  N/A    Disabled
+10520   1908    WmiPrvSE.exe    0xd40327456080  0       -       0       False   2026-06-23 06:04:28.000000 UTC  2026-06-23 06:23:01.000000 UTC  Disabled
+10536   1760    IDBWMService.e  0xd403274ba080  6       -       0       False   2026-06-23 06:04:28.000000 UTC  N/A    Disabled
+10636   1760    sppsvc.exe      0xd403274c2080  0       -       0       False   2026-06-23 06:04:28.000000 UTC  2026-06-23 06:05:27.000000 UTC  Disabled
+10792   10536   conhost.exe     0xd403273ab0c0  4       -       0       False   2026-06-23 06:04:28.000000 UTC  N/A    Disabled
+10844   10536   IDBWM.exe       0xd4032737a080  8       -       0       False   2026-06-23 06:04:28.000000 UTC  N/A    Disabled
+11004   6280    LNV_DES.exe     0xd403276b70c0  8       -       1       False   2026-06-23 06:04:28.000000 UTC  N/A    Disabled
+10580   1760    WmiApSrv.exe    0xd403273e5080  3       -       0       False   2026-06-23 06:04:29.000000 UTC  N/A    Disabled
+11612   6208    GameInputRedis  0xd40327685080  2       -       1       False   2026-06-23 06:04:29.000000 UTC  N/A    Disabled
+11656   6308    ipf_helper.exe  0xd403264e7080  6       -       1       False   2026-06-23 06:04:29.000000 UTC  N/A    Disabled
+11700   6352    uihost.exe      0xd403276a8080  70      -       1       False   2026-06-23 06:04:29.000000 UTC  N/A    Disabled
+11744   1760    IntelConnectSe  0xd40327342080  6       -       0       False   2026-06-23 06:04:29.000000 UTC  N/A    Disabled
+11956   6188    DAX3API.exe     0xd403265020c0  6       -       1       False   2026-06-23 06:04:29.000000 UTC  N/A    Disabled
+11992   6264    FnHotkeyCapsLK  0xd403270d3080  0       -       1       False   2026-06-23 06:04:29.000000 UTC  2026-06-23 06:04:36.000000 UTC  Disabled
+12064   1760    svchost.exe     0xd4032792c080  12      -       0       False   2026-06-23 06:04:29.000000 UTC  N/A    Disabled
+12072   1760    svchost.exe     0xd4032792a080  0       -       0       False   2026-06-23 06:04:29.000000 UTC  2026-06-23 09:36:49.000000 UTC  Disabled
+12088   1760    IntelGraphicsS  0xd40327aa7080  15      -       0       False   2026-06-23 06:04:29.000000 UTC  N/A    Disabled
+12096   1760    gamingservices  0xd40327aa50c0  18      -       0       False   2026-06-23 06:04:29.000000 UTC  N/A    Disabled
+12112   1760    gamingservices  0xd40327aa1080  39      -       0       False   2026-06-23 06:04:29.000000 UTC  N/A    Disabled
+12132   6656    nvcontainer.ex  0xd40327a9b080  16      -       1       False   2026-06-23 06:04:29.000000 UTC  N/A    Disabled
+12224   3120    sihost.exe      0xd40327bd1080  13      -       1       False   2026-06-23 06:04:29.000000 UTC  N/A    Disabled
+12236   1760    svchost.exe     0xd40327bd5080  2       -       1       False   2026-06-23 06:04:29.000000 UTC  N/A    Disabled
+12244   1760    svchost.exe     0xd40327bcf080  8       -       1       False   2026-06-23 06:04:29.000000 UTC  N/A    Disabled
+11716   6616    UserSSCtrl.exe  0xd40327be6080  0       -       1       False   2026-06-23 06:04:29.000000 UTC  2026-06-23 06:04:58.000000 UTC  Disabled
+10040   6656    nvcontainer.ex  0xd40327bde080  30      -       1       False   2026-06-23 06:04:29.000000 UTC  N/A    Disabled
+8152    1760    svchost.exe     0xd40327ce7080  3       -       1       False   2026-06-23 06:04:29.000000 UTC  N/A    Disabled
+12300   6264    FnHotkeyUtilit  0xd40327ce1080  0       -       1       False   2026-06-23 06:04:29.000000 UTC  2026-06-23 06:04:36.000000 UTC  Disabled
+12336   6616    SmartSenseCont  0xd40327cd5080  3       -       1       False   2026-06-23 06:04:29.000000 UTC  N/A    Disabled
+12512   12336   conhost.exe     0xd40327dd2080  3       -       1       False   2026-06-23 06:04:29.000000 UTC  N/A    Disabled
+12540   1908    SpatialAudioLi  0xd40326410080  0       -       1       False   2026-06-23 06:04:30.000000 UTC  2026-06-23 06:05:35.000000 UTC  Disabled
+12636   11744   conhost.exe     0xd40327942080  4       -       0       False   2026-06-23 06:04:30.000000 UTC  N/A    Disabled
+12748   1760    svchost.exe     0xd40327ee5080  6       -       1       False   2026-06-23 06:04:30.000000 UTC  N/A    Disabled
+12804   1760    svchost.exe     0xd40327ed80c0  0       -       0       False   2026-06-23 06:04:30.000000 UTC  2026-06-23 06:05:18.000000 UTC  Disabled
+12848   1908    unsecapp.exe    0xd40327ed0080  3       -       1       False   2026-06-23 06:04:30.000000 UTC  N/A    Disabled
+12880   11744   IntelConnect.e  0xd40327ecb080  16      -       0       False   2026-06-23 06:04:30.000000 UTC  N/A    Disabled
+13176   3032    MicrosoftEdgeU  0xd40328037080  0       -       0       True    2026-06-23 06:04:30.000000 UTC  2026-06-23 06:04:40.000000 UTC  Disabled
+13212   3032    taskhostw.exe   0xd40327f92080  8       -       1       False   2026-06-23 06:04:30.000000 UTC  N/A    Disabled
+13272   3032    updater.exe     0xd4032803f080  0       -       0       False   2026-06-23 06:04:30.000000 UTC  2026-06-23 06:04:39.000000 UTC  Disabled
+12556   3032    BraveUpdate.ex  0xd40328018080  0       -       0       True    2026-06-23 06:04:30.000000 UTC  2026-06-23 06:04:39.000000 UTC  Disabled
+13172   3032    MDMAgent.exe    0xd403281a7080  0       -       0       False   2026-06-23 06:04:30.000000 UTC  2026-06-23 06:04:32.000000 UTC  Disabled
+13384   1760    svchost.exe     0xd40328215080  4       -       0       False   2026-06-23 06:04:30.000000 UTC  N/A    Disabled
+13412   3032    updater.exe     0xd4032820b080  0       -       1       False   2026-06-23 06:04:30.000000 UTC  2026-06-23 06:04:44.000000 UTC  Disabled
+13472   3032    nvnodejslaunch  0xd403282b4080  0       -       1       True    2026-06-23 06:04:30.000000 UTC  2026-06-23 06:04:41.000000 UTC  Disabled
+13680   1760    svchost.exe     0xd4032839d080  6       -       0       False   2026-06-23 06:04:30.000000 UTC  N/A    Disabled
+13776   6148    AggregatorHost  0xd403283a4080  3       -       0       False   2026-06-23 06:04:30.000000 UTC  N/A    Disabled
+13804   1760    warp-svc.exe    0xd40324b5a080  49      -       0       False   2026-06-23 06:04:30.000000 UTC  N/A    Disabled
+13876   3032    taskhostw.exe   0xd40319f25080  0       -       1       False   2026-06-23 06:04:30.000000 UTC  2026-06-23 06:04:34.000000 UTC  Disabled
+13520   2136    userinit.exe    0xd40319f2f080  0       -       1       False   2026-06-23 06:04:30.000000 UTC  2026-06-23 06:04:53.000000 UTC  Disabled
+13924   1760    svchost.exe     0xd40328439080  0       -       0       False   2026-06-23 06:04:30.000000 UTC  2026-06-23 06:05:00.000000 UTC  Disabled
+10748   1760    svchost.exe     0xd40328437080  6       -       0       False   2026-06-23 06:04:30.000000 UTC  N/A    Disabled
+14340   1760    UDClientServic  0xd403284330c0  57      -       0       False   2026-06-23 06:04:30.000000 UTC  N/A    Disabled
+14348   1760    svchost.exe     0xd40318e60080  3       -       0       False   2026-06-23 06:04:30.000000 UTC  N/A    Disabled
+14356   1760    WMIRegistratio  0xd40328434080  2       -       0       True    2026-06-23 06:04:30.000000 UTC  N/A    Disabled
+14364   1760    svchost.exe     0xd40318e5b080  2       -       0       False   2026-06-23 06:04:30.000000 UTC  N/A    Disabled
+14372   1760    MsMpEng.exe     0xd40328407080  95      -       0       False   2026-06-23 06:04:30.000000 UTC  N/A    Disabled
+14432   13520   explorer.exe    0xd403287430c0  135     -       1       False   2026-06-23 06:04:30.000000 UTC  N/A    Disabled
+14532   1760    svchost.exe     0xd403284b2080  11      -       0       False   2026-06-23 06:04:30.000000 UTC  N/A    Disabled
+14664   12088   PresentMonServ  0xd403284ce080  12      -       0       False   2026-06-23 06:04:30.000000 UTC  N/A    Disabled
+14692   12224   ShellHost.exe   0xd403284c6080  8       -       1       False   2026-06-23 06:04:30.000000 UTC  N/A    Disabled
+14740   14664   conhost.exe     0xd40328919080  2       -       0       False   2026-06-23 06:04:30.000000 UTC  N/A    Disabled
+15016   6328    ConfigServiceA  0xd40323435080  0       -       0       False   2026-06-23 06:04:30.000000 UTC  2026-06-23 06:04:36.000000 UTC  Disabled
+15136   1760    svchost.exe     0xd40329add080  0       -       0       False   2026-06-23 06:04:30.000000 UTC  2026-06-23 06:32:43.000000 UTC  Disabled
+15212   14356   mofcomp.exe     0xd40327c4c080  0       -       0       True    2026-06-23 06:04:30.000000 UTC  2026-06-23 06:04:30.000000 UTC  Disabled
+14744   13272   updater.exe     0xd40329acf080  0       -       0       False   2026-06-23 06:04:30.000000 UTC  2026-06-23 06:04:39.000000 UTC  Disabled
+5964    14356   mofcomp.exe     0xd40318fa8080  0       -       0       True    2026-06-23 06:04:30.000000 UTC  2026-06-23 06:04:30.000000 UTC  Disabled
+1896    1760    svchost.exe     0xd40329be4080  5       -       0       False   2026-06-23 06:04:30.000000 UTC  N/A    Disabled
+15328   1760    svchost.exe     0xd40329be3080  2       -       0       False   2026-06-23 06:04:30.000000 UTC  N/A    Disabled
+2748    15328   drvinst.exe     0xd40329dd70c0  0       -       0       False   2026-06-23 06:04:30.000000 UTC  2026-06-23 06:04:31.000000 UTC  Disabled
+5420    12224   CrossDeviceRes  0xd40329dda080  7       -       1       False   2026-06-23 06:04:30.000000 UTC  N/A    Disabled
+15364   1760    svchost.exe     0xd40329e65080  9       -       0       False   2026-06-23 06:04:31.000000 UTC  N/A    Disabled
+15428   14372   wevtutil.exe    0xd40329acb080  0       -       0       False   2026-06-23 06:04:31.000000 UTC  2026-06-23 06:04:31.000000 UTC  Disabled
+15444   15428   conhost.exe     0xd40327ae7080  0       -       0       False   2026-06-23 06:04:31.000000 UTC  2026-06-23 06:04:31.000000 UTC  Disabled
+15564   1760    svchost.exe     0xd40329f5e080  10      -       1       False   2026-06-23 06:04:31.000000 UTC  N/A    Disabled
+15676   1760    svchost.exe     0xd40319da2080  0       -       0       False   2026-06-23 06:04:31.000000 UTC  2026-06-23 06:05:16.000000 UTC  Disabled
+16124   1908    CrossDeviceSer  0xd4032a21e080  15      -       1       False   2026-06-23 06:04:31.000000 UTC  N/A    Disabled
+16332   1760    svchost.exe     0xd4032a3e8080  2       -       0       False   2026-06-23 06:04:31.000000 UTC  N/A    Disabled
+15632   1760    svchost.exe     0xd4032a4cd080  12      -       0       False   2026-06-23 06:04:31.000000 UTC  N/A    Disabled
+15460   1760    svchost.exe     0xd4032a83d080  16      -       0       False   2026-06-23 06:04:32.000000 UTC  N/A    Disabled
+16116   1760    svchost.exe     0xd4032a005080  7       -       0       False   2026-06-23 06:04:32.000000 UTC  N/A    Disabled
+15304   1760    svchost.exe     0xd4032a54e080  8       -       0       False   2026-06-23 06:04:32.000000 UTC  N/A    Disabled
+16496   1908    unsecapp.exe    0xd4032a51e080  3       -       1       False   2026-06-23 06:04:32.000000 UTC  N/A    Disabled
+16668   1760    svchost.exe     0xd4032a53e080  13      -       0       False   2026-06-23 06:04:32.000000 UTC  N/A    Disabled
+16600   1908    SearchHost.exe  0xd4032a562080  14      -       1       False   2026-06-23 06:04:32.000000 UTC  N/A    Disabled
+16752   1908    StartMenuExper  0xd4032a510080  17      -       1       False   2026-06-23 06:04:32.000000 UTC  N/A    Disabled
+16904   1908    WidgetBoard.ex  0xd4032a7e7080  4       -       1       False   2026-06-23 06:04:32.000000 UTC  N/A    Disabled
+16968   1908    RuntimeBroker.  0xd4032a515080  14      -       1       False   2026-06-23 06:04:32.000000 UTC  N/A    Disabled
+15488   1760    svchost.exe     0xd4032acd80c0  3       -       1       False   2026-06-23 06:04:32.000000 UTC  N/A    Disabled
+16944   1908    WidgetService.  0xd4032d0340c0  7       -       1       False   2026-06-23 06:04:33.000000 UTC  N/A    Disabled
+17752   1908    MicrosoftStart  0xd4032b042080  10      -       1       False   2026-06-23 06:04:33.000000 UTC  N/A    Disabled
+17872   1760    svchost.exe     0xd4032b2e9080  7       -       0       False   2026-06-23 06:04:33.000000 UTC  N/A    Disabled
+16908   16600   msedgewebview2  0xd4032b539080  51      -       1       False   2026-06-23 06:04:33.000000 UTC  N/A    Disabled
+18024   16908   msedgewebview2  0xd4032b526080  8       -       1       False   2026-06-23 06:04:34.000000 UTC  N/A    Disabled
+19036   16908   msedgewebview2  0xd4032beb8080  22      -       1       False   2026-06-23 06:04:34.000000 UTC  N/A    Disabled
+19068   16908   msedgewebview2  0xd4032beb5080  44      -       1       False   2026-06-23 06:04:34.000000 UTC  N/A    Disabled
+19272   16908   msedgewebview2  0xd4032bf59080  10      -       1       False   2026-06-23 06:04:34.000000 UTC  N/A    Disabled
+19392   3412    ctfmon.exe      0xd4032bb560c0  17      -       1       False   2026-06-23 06:04:34.000000 UTC  N/A    Disabled
+18300   3412    TabTip.exe      0xd4032bf90080  11      -       1       False   2026-06-23 06:04:34.000000 UTC  N/A    Disabled
+18804   16908   msedgewebview2  0xd403282f1080  32      -       1       False   2026-06-23 06:04:34.000000 UTC  N/A    Disabled
+19608   1908    LockApp.exe     0xd4032d23b080  22      -       1       False   2026-06-23 06:04:34.000000 UTC  N/A    Disabled
+20248   1908    RuntimeBroker.  0xd4032d6dc080  54      -       1       False   2026-06-23 06:04:34.000000 UTC  N/A    Disabled
+20444   1760    SearchIndexer.  0xd4032d981080  11      -       0       False   2026-06-23 06:04:34.000000 UTC  N/A    Disabled
+19560   1760    svchost.exe     0xd4032d6e8080  6       -       1       False   2026-06-23 06:04:35.000000 UTC  N/A    Disabled
+20764   6328    LenovoVantage-  0xd4032bb0a080  21      -       0       True    2026-06-23 06:04:35.000000 UTC  N/A    Disabled
+20972   20600   msiexec.exe     0xd4032d6e0080  0       -       0       False   2026-06-23 06:04:35.000000 UTC  2026-06-23 06:04:38.000000 UTC  Disabled
+20656   1760    GameInputSvc.e  0xd4032b80d080  3       -       0       False   2026-06-23 06:04:35.000000 UTC  N/A    Disabled
+20820   20656   GameInputSvc.e  0xd4032b69c080  10      -       1       False   2026-06-23 06:04:35.000000 UTC  N/A    Disabled
+21060   6264    FnHotkeyCapsLK  0xd4032bbfa080  2       -       1       False   2026-06-23 06:04:36.000000 UTC  N/A    Disabled
+21240   6264    FnHotkeyUtilit  0xd4032ae2c080  16      -       1       False   2026-06-23 06:04:36.000000 UTC  N/A    Disabled
+21464   6656    rundll32.exe    0xd40323dba080  0       -       1       False   2026-06-23 06:04:37.000000 UTC  2026-06-23 06:04:39.000000 UTC  Disabled
+20724   1760    svchost.exe     0xd40328038080  6       -       0       False   2026-06-23 06:04:38.000000 UTC  N/A    Disabled
+16008   4872    wlanext.exe     0xd4032bcec080  4       -       0       False   2026-06-23 06:04:38.000000 UTC  N/A    Disabled
+22264   6656    rundll32.exe    0xd4032b7f5080  0       -       1       False   2026-06-23 06:04:38.000000 UTC  2026-06-23 06:04:38.000000 UTC  Disabled
+22344   1908    ShellExperienc  0xd4032bc83080  21      -       1       False   2026-06-23 06:04:38.000000 UTC  N/A    Disabled
+21916   1908    RuntimeBroker.  0xd4032eae7080  2       -       1       False   2026-06-23 06:04:39.000000 UTC  N/A    Disabled
+11976   6656    nvsphelper64.e  0xd4032eadd080  5       -       1       False   2026-06-23 06:04:39.000000 UTC  N/A    Disabled
+22228   12132   NVIDIA Share.e  0xd4032dd90080  35      -       1       False   2026-06-23 06:04:39.000000 UTC  N/A    Disabled
+22776   22228   NVIDIA Share.e  0xd4032ee6b080  14      -       1       False   2026-06-23 06:04:40.000000 UTC  N/A    Disabled
+23128   23112   NVIDIA Web Hel  0xd4032f095080  91      -       1       True    2026-06-23 06:04:40.000000 UTC  N/A    Disabled
+23136   23128   conhost.exe     0xd4032f097080  2       -       1       False   2026-06-23 06:04:40.000000 UTC  N/A    Disabled
+11088   22228   NVIDIA Share.e  0xd40328015080  18      -       1       False   2026-06-23 06:04:41.000000 UTC  N/A    Disabled
+24128   1760    NisSrv.exe      0xd4032edef080  7       -       0       False   2026-06-23 06:04:42.000000 UTC  N/A    Disabled
+24212   1908    TextInputHost.  0xd40327ed6080  20      -       1       False   2026-06-23 06:04:42.000000 UTC  N/A    Disabled
+23200   14432   SecurityHealth  0xd4032ef73080  1       -       1       False   2026-06-23 06:04:45.000000 UTC  N/A    Disabled
+23556   1760    SecurityHealth  0xd4032f5b5080  11      -       0       False   2026-06-23 06:04:45.000000 UTC  N/A    Disabled
+22172   1760    svchost.exe     0xd4032bb7b080  9       -       0       False   2026-06-23 06:04:46.000000 UTC  N/A    Disabled
+21940   14432   RtkAudUService  0xd4032bc86080  8       -       1       False   2026-06-23 06:04:46.000000 UTC  N/A    Disabled
+22456   14432   OneDrive.exe    0xd40318fb1080  36      -       1       False   2026-06-23 06:04:47.000000 UTC  N/A    Disabled
+24964   14432   BlueStacksServ  0xd40327325080  30      -       1       False   2026-06-23 06:04:48.000000 UTC  N/A    Disabled
+25092   24964   BlueStacksServ  0xd403268e8080  59      -       1       False   2026-06-23 06:04:49.000000 UTC  N/A    Disabled
+25256   24964   BlueStacksServ  0xd40326ab9080  13      -       1       False   2026-06-23 06:04:49.000000 UTC  N/A    Disabled
+25332   24964   BlueStacksServ  0xd4032696d080  15      -       1       False   2026-06-23 06:04:49.000000 UTC  N/A    Disabled
+9956    14432   AdobeCollabSyn  0xd403270950c0  10      -       1       False   2026-06-23 06:04:52.000000 UTC  N/A    Disabled
+21944   9956    AdobeCollabSyn  0xd4032ea75080  31      -       1       False   2026-06-23 06:04:52.000000 UTC  N/A    Disabled
+25532   1908    RuntimeBroker.  0xd40330f30080  6       -       1       False   2026-06-23 06:04:58.000000 UTC  N/A    Disabled
+26580   21452   PSTrayFactory.  0xd4032bc3d080  1       -       1       True    2026-06-23 06:05:01.000000 UTC  N/A    Disabled
+2344    26580   pstf_x64_stub.  0xd40330f54080  1       -       1       False   2026-06-23 06:05:01.000000 UTC  N/A    Disabled
+15600   14432   steam.exe       0xd4032f7c6080  41      -       1       False   2026-06-23 06:05:02.000000 UTC  N/A    Disabled
+17336   15600   steamsysinfo.e  0xd403282de080  0       -       1       False   2026-06-23 06:05:02.000000 UTC  2026-06-23 06:05:02.000000 UTC  Disabled
+26176   15600   steamwebhelper  0xd40326878080  42      -       1       False   2026-06-23 06:05:02.000000 UTC  N/A    Disabled
+26932   1760    steamservice.e  0xd4032ea43080  4       -       0       True    2026-06-23 06:05:02.000000 UTC  N/A    Disabled
+25860   26176   steamwebhelper  0xd4032fa99080  6       -       1       False   2026-06-23 06:05:02.000000 UTC  N/A    Disabled
+27008   26176   steamwebhelper  0xd403310e1080  39      -       1       False   2026-06-23 06:05:02.000000 UTC  N/A    Disabled
+27100   26176   steamwebhelper  0xd403310eb080  23      -       1       False   2026-06-23 06:05:03.000000 UTC  N/A    Disabled
+13812   26176   steamwebhelper  0xd4033170a080  9       -       1       False   2026-06-23 06:05:03.000000 UTC  N/A    Disabled
+27588   14432   mscopilot.exe   0xd403316e8080  0       -       1       False   2026-06-23 06:05:04.000000 UTC  2026-06-23 06:38:41.000000 UTC  Disabled
+20240   26176   steamwebhelper  0xd40331c6d080  29      -       1       False   2026-06-23 06:05:05.000000 UTC  N/A    Disabled
+20740   12224   WhatsApp.Root.  0xd4032ea98080  0       -       1       False   2026-06-23 06:05:08.000000 UTC  2026-06-23 06:05:20.000000 UTC  Disabled
+11784   1908    RuntimeBroker.  0xd4032d7d4080  2       -       1       False   2026-06-23 06:05:09.000000 UTC  N/A    Disabled
+28560   14432   Cloudflare WAR  0xd403326430c0  50      -       1       False   2026-06-23 06:05:11.000000 UTC  N/A    Disabled
+28580   28528   jusched.exe     0xd403327ae0c0  1       -       1       True    2026-06-23 06:05:11.000000 UTC  N/A    Disabled
+27692   14432   CodeMeterCC.ex  0xd40332694080  1       -       1       False   2026-06-23 06:05:12.000000 UTC  N/A    Disabled
+29360   14432   nierserver.exe  0xd40332640080  6       -       1       True    2026-06-23 06:05:14.000000 UTC  N/A    Disabled
+29780   1760    svchost.exe     0xd40332a52080  4       -       1       False   2026-06-23 06:05:19.000000 UTC  N/A    Disabled
+30524   30448   WhatsApp.Root.  0xd403312e0080  37      -       1       False   2026-06-23 06:05:20.000000 UTC  N/A    Disabled
+29124   30524   msedgewebview2  0xd4032f4340c0  53      -       1       False   2026-06-23 06:05:21.000000 UTC  N/A    Disabled
+29160   29124   msedgewebview2  0xd4033308f080  8       -       1       False   2026-06-23 06:05:21.000000 UTC  N/A    Disabled
+29092   29124   msedgewebview2  0xd4033301f080  48      -       1       False   2026-06-23 06:05:21.000000 UTC  N/A    Disabled
+28948   29124   msedgewebview2  0xd4033301d080  22      -       1       False   2026-06-23 06:05:21.000000 UTC  N/A    Disabled
+29720   29124   msedgewebview2  0xd40332203080  10      -       1       False   2026-06-23 06:05:21.000000 UTC  N/A    Disabled
+28036   29124   msedgewebview2  0xd4032ea40080  41      -       1       False   2026-06-23 06:05:22.000000 UTC  N/A    Disabled
+22636   26176   steamwebhelper  0xd40333192080  28      -       1       False   2026-06-23 06:05:22.000000 UTC  N/A    Disabled
+5368    16908   msedgewebview2  0xd4031d90f080  35      -       1       False   2026-06-23 06:05:24.000000 UTC  N/A    Disabled
+21416   3032    wpscloudsvr.ex  0xd4032baae080  94      -       1       False   2026-06-23 06:05:30.000000 UTC  N/A    Disabled
+29852   1908    PushNotificati  0xd40324090080  2       -       1       False   2026-06-23 06:05:33.000000 UTC  N/A    Disabled
+17552   21416   ksomisc.exe     0xd403336ec080  0       -       1       False   2026-06-23 06:05:41.000000 UTC  2026-06-23 06:05:43.000000 UTC  Disabled
+30432   14340   MessagingPlugi  0xd4031ae9b080  16      -       1       False   2026-06-23 06:05:42.000000 UTC  N/A    Disabled
+30416   30432   conhost.exe     0xd403339b80c0  2       -       1       False   2026-06-23 06:05:42.000000 UTC  N/A    Disabled
+4568    14340   AppProvisionin  0xd403339a70c0  12      -       0       False   2026-06-23 06:05:42.000000 UTC  N/A    Disabled
+30284   4568    conhost.exe     0xd403339a2080  4       -       0       False   2026-06-23 06:05:42.000000 UTC  N/A    Disabled
+3224    1760    svchost.exe     0xd4032d5e4080  8       -       0       False   2026-06-23 06:06:17.000000 UTC  N/A    Disabled
+18316   1908    FileCoAuth.exe  0xd40331e80080  4       -       1       False   2026-06-23 06:06:17.000000 UTC  N/A    Disabled
+22584   1760    svchost.exe     0xd403195ad080  13      -       0       False   2026-06-23 06:06:30.000000 UTC  N/A    Disabled
+21212   1760    svchost.exe     0xd403274b2080  8       -       0       False   2026-06-23 06:06:31.000000 UTC  N/A    Disabled
+30352   1760    svchost.exe     0xd40333aea080  4       -       0       False   2026-06-23 06:06:31.000000 UTC  N/A    Disabled
+2880    1760    svchost.exe     0xd4031ae92080  28      -       0       False   2026-06-23 06:06:31.000000 UTC  N/A    Disabled
+30572   1760    svchost.exe     0xd4032b2ed080  8       -       0       False   2026-06-23 06:06:31.000000 UTC  N/A    Disabled
+7744    1760    svchost.exe     0xd40332f27080  0       -       0       False   2026-06-23 06:08:51.000000 UTC  2026-06-23 06:08:58.000000 UTC  Disabled
+12360   12120   OneDrive.Sync.  0xd4033217a080  31      -       1       False   2026-06-23 06:08:54.000000 UTC  N/A    Disabled
+25732   3032    LSBUpdater.exe  0xd4032bec3080  0       -       1       False   2026-06-23 06:09:30.000000 UTC  2026-06-23 06:09:31.000000 UTC  Disabled
+17272   25732   cmd.exe 0xd4031939a080  1       -       1       False   2026-06-23 06:09:31.000000 UTC  N/A     Disabled
+26360   17272   conhost.exe     0xd40317588080  2       -       1       False   2026-06-23 06:09:31.000000 UTC  N/A    Disabled
+18684   17272   LSB.exe 0xd4033180a080  6       -       1       False   2026-06-23 06:09:31.000000 UTC  N/A     Disabled
+16568   1760    Locator.exe     0xd403305f0080  2       -       0       False   2026-06-23 06:09:36.000000 UTC  N/A    Disabled
+15236   6328    LenovoVantage-  0xd40319b66080  14      -       1       True    2026-06-23 06:09:39.000000 UTC  N/A    Disabled
+8032    6328    LenovoVantage-  0xd403174dd080  0       -       1       False   2026-06-23 06:09:39.000000 UTC  2026-06-23 06:09:54.000000 UTC  Disabled
+12992   1908    backgroundTask  0xd4032722d080  4       -       1       False   2026-06-23 06:09:42.000000 UTC  N/A    Disabled
+6088    1908    RuntimeBroker.  0xd40334367080  2       -       1       False   2026-06-23 06:09:42.000000 UTC  N/A    Disabled
+15440   6328    LenovoVantage-  0xd403344f3080  0       -       1       False   2026-06-23 06:09:44.000000 UTC  2026-06-23 06:09:54.000000 UTC  Disabled
+29960   28580   jucheck.exe     0xd403305e4080  3       -       1       True    2026-06-23 06:10:11.000000 UTC  N/A    Disabled
+15856   1908    ApplicationFra  0xd40318fcc080  28      -       1       False   2026-06-23 06:10:28.000000 UTC  N/A    Disabled
+29844   1908    SystemSettings  0xd40324c19080  45      -       1       False   2026-06-23 06:10:28.000000 UTC  N/A    Disabled
+19160   1760    svchost.exe     0xd4031dc4b080  2       -       0       False   2026-06-23 06:10:30.000000 UTC  N/A    Disabled
+17340   1760    svchost.exe     0xd40334505080  3       -       1       False   2026-06-23 06:10:30.000000 UTC  N/A    Disabled
+2992    1908    UserOOBEBroker  0xd40319558080  1       -       1       False   2026-06-23 06:10:31.000000 UTC  N/A    Disabled
+11324   1760    svchost.exe     0xd403329b7080  12      -       0       False   2026-06-23 06:10:31.000000 UTC  N/A    Disabled
+24788   14432   chrome.exe      0xd40333ad7080  48      -       1       False   2026-06-23 06:10:47.000000 UTC  N/A    Disabled
+17456   24788   chrome.exe      0xd40330d46080  8       -       1       False   2026-06-23 06:10:47.000000 UTC  N/A    Disabled
+3844    24788   chrome.exe      0xd40319d68080  54      -       1       False   2026-06-23 06:10:47.000000 UTC  N/A    Disabled
+26540   24788   chrome.exe      0xd40334c3c080  26      -       1       False   2026-06-23 06:10:47.000000 UTC  N/A    Disabled
+3104    24788   chrome.exe      0xd40334757080  11      -       1       False   2026-06-23 06:10:47.000000 UTC  N/A    Disabled
+8096    24788   chrome.exe      0xd40334773080  33      -       1       False   2026-06-23 06:10:51.000000 UTC  N/A    Disabled
+8100    24788   chrome.exe      0xd40332db7080  35      -       1       False   2026-06-23 06:11:02.000000 UTC  N/A    Disabled
+17264   24788   chrome.exe      0xd4033460f080  15      -       1       False   2026-06-23 06:11:03.000000 UTC  N/A    Disabled
+30116   24788   chrome.exe      0xd40332a84080  12      -       1       False   2026-06-23 06:11:03.000000 UTC  N/A    Disabled
+4532    24788   chrome.exe      0xd4032e5e9080  28      -       1       False   2026-06-23 06:11:27.000000 UTC  N/A    Disabled
+26484   10872   msiexec.exe     0xd4032f3cb080  0       -       0       True    2026-06-23 06:11:56.000000 UTC  2026-06-23 06:12:19.000000 UTC  Disabled
+17608   24788   chrome.exe      0xd40334c14080  36      -       1       False   2026-06-23 06:12:09.000000 UTC  N/A    Disabled
+23772   1760    remoting_host.  0xd403236d6080  11      -       0       True    2026-06-23 06:12:18.000000 UTC  N/A    Disabled
+20200   23772   remoting_host.  0xd403349d4080  18      -       0       True    2026-06-23 06:12:18.000000 UTC  N/A    Disabled
+5024    1908    AppActions.exe  0xd40333969080  7       -       1       False   2026-06-23 06:14:30.000000 UTC  N/A    Disabled
+4648    1760    svchost.exe     0xd403378ea080  5       -       0       False   2026-06-23 06:38:37.000000 UTC  N/A    Disabled
+4076    3972    msedge.exe      0xd4033798f080  57      -       1       False   2026-06-23 06:38:39.000000 UTC  N/A    Disabled
+25064   4076    msedge.exe      0xd4033e4ac080  8       -       1       False   2026-06-23 06:38:39.000000 UTC  N/A    Disabled
+2064    4076    msedge.exe      0xd403372130c0  18      -       1       False   2026-06-23 06:38:39.000000 UTC  N/A    Disabled
+18696   4076    msedge.exe      0xd403372ed080  20      -       1       False   2026-06-23 06:38:39.000000 UTC  N/A    Disabled
+19080   4076    msedge.exe      0xd403377b3080  10      -       1       False   2026-06-23 06:38:39.000000 UTC  N/A    Disabled
+30464   4076    msedge.exe      0xd40336cdd080  29      -       1       False   2026-06-23 06:38:39.000000 UTC  N/A    Disabled
+8064    4076    msedge.exe      0xd40336208080  14      -       1       False   2026-06-23 06:38:39.000000 UTC  N/A    Disabled
+25564   4076    msedge.exe      0xd40337a62080  13      -       1       False   2026-06-23 06:38:39.000000 UTC  N/A    Disabled
+28184   4076    msedge.exe      0xd40337a65080  16      -       1       False   2026-06-23 06:38:39.000000 UTC  N/A    Disabled
+20804   27588   mscopilot.exe   0xd403370a5080  61      -       1       False   2026-06-23 06:38:41.000000 UTC  N/A    Disabled
+28764   20804   mscopilot.exe   0xd40337079080  8       -       1       False   2026-06-23 06:38:41.000000 UTC  N/A    Disabled
+16104   20804   mscopilot.exe   0xd4033e48c080  46      -       1       False   2026-06-23 06:38:41.000000 UTC  N/A    Disabled
+12164   20804   mscopilot.exe   0xd4033edf0080  25      -       1       False   2026-06-23 06:38:41.000000 UTC  N/A    Disabled
+2808    20804   mscopilot.exe   0xd4033edde080  11      -       1       False   2026-06-23 06:38:41.000000 UTC  N/A    Disabled
+22724   24788   chrome.exe      0xd40337c99080  36      -       1       False   2026-06-23 06:38:42.000000 UTC  N/A    Disabled
+12940   24788   chrome.exe      0xd4033edee080  34      -       1       False   2026-06-23 06:40:49.000000 UTC  N/A    Disabled
+2468    24788   chrome.exe      0xd40337ddb080  34      -       1       False   2026-06-23 06:42:48.000000 UTC  N/A    Disabled
+24664   29124   msedgewebview2  0xd40337cb6080  10      -       1       False   2026-06-23 07:02:26.000000 UTC  N/A    Disabled
+24460   2136    LogonUI.exe     0xd403385da080  0       -       1       False   2026-06-23 08:21:56.000000 UTC  2026-06-24 02:37:46.000000 UTC  Disabled
+26136   1760    svchost.exe     0xd4033e2c50c0  27      -       0       False   2026-06-23 09:46:07.000000 UTC  N/A    Disabled
+8556    1908    WmiPrvSE.exe    0xd403466c7080  9       -       0       False   2026-06-23 09:46:08.000000 UTC  N/A    Disabled
+32572   4712    audiodg.exe     0xd403316570c0  6       -       0       False   2026-06-24 02:37:43.000000 UTC  N/A    Disabled
+34668   6616    UserSSCtrl.exe  0xd40327be5080  5       -       1       False   2026-06-24 02:37:45.000000 UTC  N/A    Disabled
+21096   1760    svchost.exe     0xd40337695080  3       -       0       False   2026-06-24 02:37:46.000000 UTC  N/A    Disabled
+29560   9956    Acrobat.exe     0xd40339e9a080  0       -       1       False   2026-06-24 02:37:49.000000 UTC  2026-06-24 02:38:02.000000 UTC  Disabled
+32860   29560   Acrobat.exe     0xd403461df080  0       -       1       False   2026-06-24 02:37:49.000000 UTC  2026-06-24 02:38:02.000000 UTC  Disabled
+35180   1760    svchost.exe     0xd40335fee080  1       -       0       False   2026-06-24 02:38:01.000000 UTC  N/A    Disabled
+26376   2880    powercfg.exe    0xd403397f6080  0       -       0       False   2026-06-24 02:38:12.000000 UTC  2026-06-24 02:38:19.000000 UTC  Disabled
+5500    2880    powercfg.exe    0xd4033a97c080  0       -       0       False   2026-06-24 02:38:19.000000 UTC  2026-06-24 02:38:26.000000 UTC  Disabled
+33196   1760    svchost.exe     0xd40361ad2080  4       -       0       False   2026-06-24 02:38:30.000000 UTC  N/A    Disabled
+20676   1908    backgroundTask  0xd4033a911080  22      -       1       False   2026-06-24 02:38:53.000000 UTC  N/A    Disabled
+26984   1908    RuntimeBroker.  0xd403398ef080  4       -       1       False   2026-06-24 02:38:53.000000 UTC  N/A    Disabled
+20100   1908    PhoneExperienc  0xd40339e5c080  22      -       1       False   2026-06-24 02:39:25.000000 UTC  N/A    Disabled
+33692   6336    Lenovo.Modern.  0xd4033a85b080  10      -       1       True    2026-06-24 02:40:45.000000 UTC  N/A    Disabled
+32376   6328    LenovoVantage-  0xd403466c8080  0       -       1       False   2026-06-24 02:42:47.000000 UTC  2026-06-24 02:43:06.000000 UTC  Disabled
+35812   24788   chrome.exe      0xd4033e7b5080  27      -       1       False   2026-06-24 03:05:09.000000 UTC  N/A    Disabled
+6668    24788   chrome.exe      0xd4035a9f5080  33      -       1       False   2026-06-24 03:05:09.000000 UTC  N/A    Disabled
+28396   24788   chrome.exe      0xd40359cd3080  41      -       1       False   2026-06-24 03:05:15.000000 UTC  N/A    Disabled
+32852   20388   EpicOnlineServ  0xd4032752b080  11      -       1       False   2026-06-24 03:08:05.000000 UTC  N/A    Disabled
+34300   32852   EpicOnlineServ  0xd40336c47080  13      -       1       False   2026-06-24 03:08:05.000000 UTC  N/A    Disabled
+3884    34300   conhost.exe     0xd403629f3080  3       -       1       False   2026-06-24 03:08:05.000000 UTC  N/A    Disabled
+31604   34956   EpicGamesLaunc  0xd4033a46b080  81      -       1       False   2026-06-24 03:08:06.000000 UTC  N/A    Disabled
+33456   31604   EpicWebHelper.  0xd4033e3b1080  36      -       1       False   2026-06-24 03:08:07.000000 UTC  N/A    Disabled
+2964    31604   CrashReportCli  0xd4032fedc080  0       -       1       False   2026-06-24 03:08:09.000000 UTC  2026-06-24 03:08:13.000000 UTC  Disabled
+34240   31604   EpicWebHelper.  0xd40336c40080  11      -       1       False   2026-06-24 03:08:09.000000 UTC  N/A    Disabled
+12388   31604   EpicWebHelper.  0xd4033a8a60c0  16      -       1       False   2026-06-24 03:08:12.000000 UTC  N/A    Disabled
+31672   31604   EpicWebHelper.  0xd40337e16080  17      -       1       False   2026-06-24 03:08:12.000000 UTC  N/A    Disabled
+1776    1760    svchost.exe     0xd4036597c080  3       -       0       False   2026-06-24 03:10:46.000000 UTC  N/A    Disabled
+19584   1908    dllhost.exe     0xd403389e7080  2       -       1       True    2026-06-24 03:11:12.000000 UTC  N/A    Disabled
+20400   1908    mscopilot_prox  0xd40337ab8080  4       -       1       False   2026-06-24 03:11:15.000000 UTC  N/A    Disabled
+22984   1908    dllhost.exe     0xd4036595e080  7       -       1       False   2026-06-24 03:11:15.000000 UTC  N/A    Disabled
+23776   1908    dllhost.exe     0xd40335fe3080  6       -       1       False   2026-06-24 03:11:15.000000 UTC  N/A    Disabled
+35552   6328    LenovoVantage-  0xd4035a052080  0       -       1       False   2026-06-24 03:11:43.000000 UTC  2026-06-24 03:12:59.000000 UTC  Disabled
+33612   6328    LenovoVantage-  0xd4033e98e080  0       -       1       False   2026-06-24 03:11:44.000000 UTC  2026-06-24 03:11:56.000000 UTC  Disabled
+32192   6328    LenovoVantage-  0xd40339ca60c0  0       -       0       False   2026-06-24 03:11:45.000000 UTC  2026-06-24 03:11:59.000000 UTC  Disabled
+12720   24788   chrome.exe      0xd40337ac5080  36      -       1       False   2026-06-24 03:11:45.000000 UTC  N/A    Disabled
+31364   6328    LenovoVantage-  0xd403460c7080  0       -       1       False   2026-06-24 03:11:46.000000 UTC  2026-06-24 03:12:14.000000 UTC  Disabled
+14036   6328    LenovoVantage-  0xd403658b5080  0       -       1       False   2026-06-24 03:12:00.000000 UTC  2026-06-24 03:12:39.000000 UTC  Disabled
+13744   6328    LenovoVantage-  0xd4033eb33080  0       -       1       False   2026-06-24 03:12:07.000000 UTC  2026-06-24 03:12:40.000000 UTC  Disabled
+14136   6328    LenovoVantage-  0xd40365a5b080  0       -       1       False   2026-06-24 03:12:32.000000 UTC  2026-06-24 03:13:30.000000 UTC  Disabled
+33796   6328    LenovoVantage-  0xd403659b1080  0       -       1       False   2026-06-24 03:12:37.000000 UTC  2026-06-24 03:13:19.000000 UTC  Disabled
+12732   6328    LenovoVantage-  0xd4033c072080  0       -       1       False   2026-06-24 03:12:38.000000 UTC  2026-06-24 03:12:50.000000 UTC  Disabled
+564     6328    LenovoVantage-  0xd4036594f080  0       -       1       False   2026-06-24 03:12:38.000000 UTC  2026-06-24 03:12:59.000000 UTC  Disabled
+33800   6328    LenovoVantage-  0xd4033e0020c0  0       -       1       False   2026-06-24 03:12:40.000000 UTC  2026-06-24 03:13:08.000000 UTC  Disabled
+19224   6328    LenovoVantage-  0xd4033c12c080  0       -       1       False   2026-06-24 03:12:42.000000 UTC  2026-06-24 03:13:21.000000 UTC  Disabled
+35732   6328    LenovoVantage-  0xd403659dd080  0       -       1       True    2026-06-24 03:12:42.000000 UTC  2026-06-24 03:12:54.000000 UTC  Disabled
+35316   6328    LenovoVantage-  0xd4033c37c080  0       -       1       False   2026-06-24 03:12:42.000000 UTC  2026-06-24 03:12:57.000000 UTC  Disabled
+12760   6328    LenovoVantage-  0xd4033c50c080  0       -       1       False   2026-06-24 03:12:42.000000 UTC  2026-06-24 03:13:00.000000 UTC  Disabled
+26728   6328    LenovoVantage-  0xd4033e4c3080  0       -       1       False   2026-06-24 03:12:43.000000 UTC  2026-06-24 03:12:59.000000 UTC  Disabled
+33628   6328    LenovoVantage-  0xd4033e9a1080  0       -       1       False   2026-06-24 03:12:43.000000 UTC  2026-06-24 03:13:00.000000 UTC  Disabled
+7852    6328    LenovoVantage-  0xd4033c565080  0       -       1       True    2026-06-24 03:12:43.000000 UTC  2026-06-24 03:12:54.000000 UTC  Disabled
+29156   6328    LenovoVantage-  0xd4033c575080  0       -       0       True    2026-06-24 03:12:43.000000 UTC  2026-06-24 03:14:39.000000 UTC  Disabled
+29680   6328    LenovoVantage-  0xd403357e8080  0       -       1       False   2026-06-24 03:12:44.000000 UTC  2026-06-24 03:12:59.000000 UTC  Disabled
+30840   6328    LenovoVantage-  0xd4033c57b080  0       -       1       False   2026-06-24 03:12:49.000000 UTC  2026-06-24 03:12:59.000000 UTC  Disabled
+30744   6328    LenovoVantage-  0xd4033c581080  0       -       1       False   2026-06-24 03:12:49.000000 UTC  2026-06-24 03:12:59.000000 UTC  Disabled
+20568   6328    LenovoVantage-  0xd4035a525080  0       -       1       False   2026-06-24 03:12:49.000000 UTC  2026-06-24 03:13:06.000000 UTC  Disabled
+3728    6328    LenovoVantage-  0xd4033c006080  0       -       1       False   2026-06-24 03:12:50.000000 UTC  2026-06-24 03:13:09.000000 UTC  Disabled
+25804   6328    LenovoVantage-  0xd4033e65c080  0       -       1       False   2026-06-24 03:12:55.000000 UTC  2026-06-24 03:13:08.000000 UTC  Disabled
+29824   6328    LenovoVantage-  0xd4033c50d080  0       -       1       False   2026-06-24 03:13:57.000000 UTC  2026-06-24 03:14:06.000000 UTC  Disabled
+31136   29156   SUMessageBox.e  0xd4033c3bf080  0       -       1       True    2026-06-24 03:14:07.000000 UTC  2026-06-24 03:14:38.000000 UTC  Disabled
+26812   24788   chrome.exe      0xd403353eb080  24      -       1       False   2026-06-24 03:16:27.000000 UTC  N/A    Disabled
+12412   24788   chrome.exe      0xd4033ea6d080  36      -       1       False   2026-06-24 03:17:23.000000 UTC  N/A    Disabled
+19088   24788   chrome.exe      0xd4033c37d080  20      -       1       False   2026-06-24 03:17:41.000000 UTC  N/A    Disabled
+35832   24788   chrome.exe      0xd4033e4e8080  23      -       1       False   2026-06-24 03:17:41.000000 UTC  N/A    Disabled
+21112   24788   chrome.exe      0xd40365b1a080  33      -       1       False   2026-06-24 03:17:43.000000 UTC  N/A    Disabled
+34372   1760    svchost.exe     0xd4033e3b2080  6       -       0       False   2026-06-24 03:17:57.000000 UTC  N/A    Disabled
+7816    24788   chrome.exe      0xd40365c2e080  18      -       1       False   2026-06-24 03:18:55.000000 UTC  N/A    Disabled
+29000   24788   chrome.exe      0xd40332fe3080  38      -       1       False   2026-06-24 03:19:05.000000 UTC  N/A    Disabled
+11312   24788   chrome.exe      0xd403240ae0c0  35      -       1       False   2026-06-24 03:19:07.000000 UTC  N/A    Disabled
+29648   24788   chrome.exe      0xd40323fec0c0  26      -       1       False   2026-06-24 03:19:19.000000 UTC  N/A    Disabled
+2792    1908    smartscreen.ex  0xd4035a499080  11      -       1       False   2026-06-24 03:19:29.000000 UTC  N/A    Disabled
+29112   24788   chrome.exe      0xd40333b92080  12      -       1       False   2026-06-24 03:19:41.000000 UTC  N/A    Disabled
+13960   20804   mscopilot.exe   0xd40333578080  34      -       1       False   2026-06-24 03:21:09.000000 UTC  N/A    Disabled
+31840   20804   mscopilot.exe   0xd403329c4080  35      -       1       False   2026-06-24 03:21:09.000000 UTC  N/A    Disabled
+21220   20804   mscopilot.exe   0xd40334b48080  28      -       1       False   2026-06-24 03:21:09.000000 UTC  N/A    Disabled
+35584   20804   mscopilot.exe   0xd4032f9d8080  13      -       1       False   2026-06-24 03:21:11.000000 UTC  N/A    Disabled
+12428   6328    LenovoVantage-  0xd4033c4b2080  11      -       0       False   2026-06-24 03:21:17.000000 UTC  N/A    Disabled
+6368    1760    svchost.exe     0xd40330d5f080  2       -       0       False   2026-06-24 03:21:17.000000 UTC  N/A    Disabled
+30828   14432   DumpIt.exe      0xd4033494b080  7       -       1       False   2026-06-24 03:22:37.000000 UTC  N/A    Disabled
+32908   30828   conhost.exe     0xd4032ef2a080  8       -       1       False   2026-06-24 03:22:37.000000 UTC  N/A    Disabled
+233109770314184 0               0xd403190da0c0  0       -       420324264       True    N/A     N/A     Disabled
+8       0               0xd403190d9ff0  3972588144      -       -       True    N/A     N/A     Disabled
+0       0               0xd403190da0b8  0       -       -       True    N/A     N/A     Disabled
+33528   1760    svchost.exe     0xd4033ebf8080  18      -       0       False   2026-06-24 03:11:45.000000 UTC  N/A    Disabled
