@@ -1,0 +1,32 @@
+# Memory Dump Analysis (Magnet DumpIt + Volatility 3)
+
+## 📌 Step 1: Acquisition (Magnet DumpIt)
+- **Tool Used:** Magnet DumpIt
+- **Process:**
+  1. Download and run Magnet DumpIt on the target system.
+  2. The tool automatically captures the full physical memory.
+  3. A `.dmp` file is generated and saved to the chosen directory:
+     ```
+     C:\Users\sunka\OneDrive\Desktop\TANAVREDDY-20260624-032237.dmp
+     ```
+- **Data Generated:** Memory dump file (`.dmp`)
+
+---
+
+## 📌 Step 2: Analysis (Volatility 3)
+- **Program Used:** Volatility 3
+- **Setup:** Run from Command Prompt / PowerShell with Python
+
+### Commands Executed
+```bash
+# OS Information
+python vol.py -f data/TANAVREDDY-20260624-032237.dmp windows.info > analysis/osinfo.txt
+
+# Process List
+python vol.py -f data/TANAVREDDY-20260624-032237.dmp windows.pslist > analysis/processlist.txt
+
+# Network Connections
+python vol.py -f data/TANAVREDDY-20260624-032237.dmp windows.netscan > analysis/netscan.txt
+
+# Malware Scan
+python vol.py -f data/TANAVREDDY-20260624-032237.dmp windows.malfind > analysis/malfind.txt
